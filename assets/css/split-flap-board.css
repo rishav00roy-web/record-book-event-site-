@@ -1,20 +1,20 @@
 .sfb_wrap {
-  --sfb-bg: #121212;
-  --sfb-tile: #1c1c1b;
-  --sfb-tile-edge: rgba(255, 255, 255, 0.08);
-  --sfb-seam: #121212;
-  --sfb-fg: #f2f2ef;
-  --sfb-grey: #7c7c78;
-  --sfb-line: rgba(255, 255, 255, 0.14);
-  --sfb-focus: rgba(255, 255, 255, 0.35);
-  --sfb-accent: #33452d;
-  --sfb-on-accent: #dee1da;
+  --sfb-bg: var(--navy);
+  --sfb-tile: var(--ink);
+  --sfb-tile-edge: var(--gold-a28);
+  --sfb-seam: var(--navy);
+  --sfb-fg: var(--gold-flap);
+  --sfb-grey: var(--muted);
+  --sfb-line: var(--line);
+  --sfb-focus: var(--gold-2);
+  --sfb-accent: var(--gold);
+  --sfb-on-accent: var(--ink);
   --sfb-margin: clamp(20px, 2.8vw, 48px);
   --sfb-gutter: clamp(12px, 1.4vw, 24px);
   --sfb-tile-w: 52px;
   --sfb-tile-h: 76px;
-  --sfb-tile-gap: 6px;
-  --sfb-row-gap: 14px;
+  --sfb-tile-gap: 8px;
+  --sfb-row-gap: 12px;
   --sfb-font: 46px;
   --sfb-radius: 5px;
   --sfb-sans: 'Switzer', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -28,10 +28,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--sfb-bg, #121212);
+  background: var(--sfb-bg);
   font-family: var(--sfb-sans, 'Switzer', -apple-system, BlinkMacSystemFont, sans-serif);
   letter-spacing: -0.02em;
-  color: var(--sfb-fg, #f2f2ef);
+  color: var(--sfb-fg);
   -webkit-font-smoothing: antialiased;
   overflow: hidden;
   user-select: none;
@@ -49,19 +49,19 @@
 .sfb_board {
   display: flex;
   flex-direction: column;
-  gap: var(--sfb-row-gap, 14px);
+  gap: var(--sfb-row-gap, 12px);
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
 
 .sfb_board:focus-visible {
-  outline: 1px solid var(--sfb-focus, rgba(255, 255, 255, 0.35));
+  outline: 1px solid var(--sfb-focus);
   outline-offset: 12px;
 }
 
 .sfb_row {
   display: flex;
-  gap: var(--sfb-tile-gap, 6px);
+  gap: var(--sfb-tile-gap, 8px);
 }
 
 .sfb_tile {
@@ -82,8 +82,8 @@
   width: 100%;
   height: calc(50% - 1px);
   overflow: hidden;
-  background: var(--sfb-tile, #1c1c1b);
-  box-shadow: inset 0 0 0 1px var(--sfb-tile-edge, rgba(255, 255, 255, 0.08));
+  background: var(--sfb-tile);
+  box-shadow: inset 0 0 0 1px var(--sfb-tile-edge);
 }
 
 .sfb_half_top,
@@ -123,11 +123,11 @@
 }
 
 .sfb_shade {
-  background: #000000;
+  background: var(--black);
 }
 
 .sfb_glint {
-  background: var(--sfb-fg, #f2f2ef);
+  background: var(--sfb-fg);
 }
 
 .sfb_char {
@@ -142,7 +142,7 @@
   font-weight: 400;
   letter-spacing: -0.02em;
   line-height: 1;
-  color: var(--sfb-fg, #f2f2ef);
+  color: var(--sfb-fg);
   font-variant-numeric: tabular-nums;
 }
 
@@ -161,10 +161,10 @@
   z-index: 4;
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 6px;
+  gap: 12px;
+  padding: 8px;
   border-radius: 999px;
-  background: var(--sfb-tile, #1c1c1b);
+  background: var(--sfb-tile);
   transform: translateX(-50%);
 }
 
@@ -179,18 +179,18 @@
   border-radius: 999px;
   border: 1px solid currentColor;
   background: transparent;
-  color: var(--sfb-fg, #f2f2ef);
+  color: var(--sfb-fg);
   cursor: pointer;
   transition: background-color 0.35s cubic-bezier(0.3, 0.9, 0.1, 1), color 0.35s cubic-bezier(0.3, 0.9, 0.1, 1);
 }
 
 .sfb_arrow:hover {
-  background: var(--sfb-fg, #f2f2ef);
-  color: var(--sfb-tile, #1c1c1b);
+  background: var(--sfb-fg);
+  color: var(--sfb-tile);
 }
 
 .sfb_arrow:focus-visible {
-  outline: 1px solid var(--sfb-focus, rgba(255, 255, 255, 0.35));
+  outline: 1px solid var(--sfb-focus);
   outline-offset: 2px;
 }
 
